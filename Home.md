@@ -12,5 +12,7 @@ a*(3000-600)=350
 2400*a=350 =0.145
 0.145*(adc-600)
 ```
+gpio 12 is up button
+gpio 14 is down button
 
 
